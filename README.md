@@ -17,7 +17,7 @@ A beautiful, modern component library for Laravel Livewire applications, styled 
 ## Requirements
 
 - PHP 8.1+
-- Laravel 10.0+
+- Laravel 11.0+
 - Livewire 3.0+
 - Tailwind CSS 3.0+
 
