@@ -19,7 +19,7 @@ A beautiful, modern component library for Laravel Livewire applications, styled 
 - PHP 8.1+
 - Laravel 11.0+
 - Livewire 3.0+
-- Tailwind CSS 3.0+
+- Tailwind CSS 4.0+
 
 ## Installation
 
@@ -31,17 +31,16 @@ composer require ujnana/pinex
 
 ### Tailwind CSS Configuration
 
-Add Pinex's view paths to your `tailwind.config.js`:
+For Tailwind CSS v4, update your CSS file (e.g., `resources/css/app.css`):
 
-```javascript
-export default {
-  content: [
-    './resources/**/*.blade.php',
-    './vendor/ujnana/pinex/src/Views/**/*.blade.php',
-  ],
-  // ... rest of your config
-}
+```css
+@import "tailwindcss";
+
+@source "../../vendor/ujnana/pinex/src/Views";
 ```
+
+> **Note**: Tailwind CSS v4 uses CSS-based configuration. The traditional `tailwind.config.js` is optional.
+> Visit [Tailwind CSS v4 documentation](https://tailwindcss.com/docs) for more details.
 
 ## Available Components
 

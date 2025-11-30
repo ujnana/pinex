@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Include Pinex component views for Tailwind scanning */
+@source "../../vendor/ujnana/pinex/src/Views";
+
+/* Your custom styles here */

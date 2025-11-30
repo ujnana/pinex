@@ -16,7 +16,7 @@
         >
             {{-- Backdrop --}}
             <div 
-                class="fixed inset-0 bg-black bg-opacity-50 transition-opacity"
+                class="fixed inset-0 bg-black/50 transition-opacity"
                 @if($closeOnBackdrop)
                     wire:click="close"
                 @endif

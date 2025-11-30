@@ -21,16 +21,30 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Bordered and hoverable options
   - Table row, head, and cell sub-components
 - Comprehensive documentation in Indonesian
-- Tailwind CSS integration
+- **Tailwind CSS v4 support** with CSS-based configuration
 - Livewire 3 support
-- Laravel 10+ and 11 support
+- Laravel 11+ and 12 support
 - MIT License
+
+### Changed
+- Updated all components to use Tailwind v4 slash notation for opacity
+- Minimum Laravel version changed to 11.0
+- Minimum Tailwind CSS version changed to 4.0
+- Modal backdrop now uses `bg-black/50` instead of `bg-black bg-opacity-50`
 
 ### Documentation
 - Complete README with usage examples
 - Detailed component documentation
 - Demo files for all components
 - Table component detailed documentation (docs/TABLE.md)
+- **Tailwind v4 migration guide** (TAILWIND_V4.md)
+- Publishing guide for Packagist (PUBLISHING.md)
+
+### Requirements
+- PHP 8.1+
+- Laravel 11.0+
+- Livewire 3.0+
+- Tailwind CSS 4.0+
 
 [Unreleased]: https://github.com/ujnana/pinex/compare/v1.0.0...HEAD
 [1.0.0]: https://github.com/ujnana/pinex/releases/tag/v1.0.0
