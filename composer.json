@@ -1,0 +1,48 @@
+{
+    "name": "ujnana/pinex",
+    "description": "A beautiful component library for Laravel Livewire with Tailwind CSS",
+    "keywords": [
+        "laravel",
+        "livewire",
+        "components",
+        "ui",
+        "tailwind",
+        "pinex"
+    ],
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Ujnana",
+            "email": "devujnana@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0|^11.0",
+        "livewire/livewire": "^3.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0",
+        "phpunit/phpunit": "^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Pinex\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Pinex\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Pinex\\PinexServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
