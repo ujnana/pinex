@@ -1,24 +1,35 @@
 {
     "name": "ujnana/pinex",
-    "description": "A beautiful component library for Laravel Livewire with Tailwind CSS",
+    "description": "A beautiful, modern component library for Laravel Livewire applications with shadcn/ui inspired design and Tailwind CSS",
     "keywords": [
         "laravel",
         "livewire",
+        "livewire-components",
         "components",
         "ui",
+        "ui-components",
         "tailwind",
-        "pinex"
+        "tailwindcss",
+        "pinex",
+        "shadcn",
+        "shadcn-ui"
     ],
+    "homepage": "https://github.com/ujnana/pinex",
     "type": "library",
     "license": "MIT",
     "authors": [
         {
             "name": "Ujnana",
-            "email": "devujnana@gmail.com"
+            "email": "your-email@example.com",
+            "role": "Developer"
         }
     ],
+    "support": {
+        "issues": "https://github.com/ujnana/pinex/issues",
+        "source": "https://github.com/ujnana/pinex"
+    },
     "require": {
-        "php": "^8.1",
+        "php": "^8.1|^8.2|^8.3",
         "illuminate/support": "^10.0|^11.0",
         "livewire/livewire": "^3.0"
     },
@@ -42,6 +53,9 @@
                 "Pinex\\PinexServiceProvider"
             ]
         }
+    },
+    "config": {
+        "sort-packages": true
     },
     "minimum-stability": "dev",
     "prefer-stable": true
